@@ -2,27 +2,52 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Follow-up para Clínicas de Estética</title>
+  <title>Clínica de Estética | Contato</title>
 </head>
 <body>
 
-  <h1>Clientes somem depois do orçamento?</h1>
+  <h1>Agende seu atendimento estético</h1>
 
   <p>
-  Criamos follow-ups automáticos no WhatsApp para clínicas de estética
-  que querem aumentar conversões sem gastar mais com anúncios.
-</p>
+    Preencha seus dados e nossa equipe entrará em contato para confirmar
+    o melhor horário para você.
+  </p>
 
-<form>
-  <input type="text" placeholder="Nome da clínica">
+  <form>
+
+  <label for="nome">Nome completo</label><br>
+  <input 
+    type="text" 
+    id="nome" 
+    name="nome" 
+    placeholder="Digite seu nome"
+    required
+  >
   <br><br>
 
-  <input type="text" placeholder="WhatsApp">
+  <label for="whatsapp">WhatsApp</label><br>
+  <input 
+    type="tel" 
+    id="whatsapp" 
+    name="whatsapp" 
+    placeholder="(21) 99999-9999"
+    required
+  >
   <br><br>
 
-  <button type="submit">Quero testar por 7 dias</button>
+  <label for="procedimento">Procedimento desejado</label><br>
+  <input 
+    type="text" 
+    id="procedimento" 
+    name="procedimento" 
+    placeholder="Ex: Botox, limpeza de pele"
+    required
+  >
+  <br><br>
+
+  <button type="submit">Quero agendar</button>
+
 </form>
-
 
 </body>
 </html>
